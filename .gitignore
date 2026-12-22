@@ -1,0 +1,12 @@
+research/*.jsonl
+__pycache__/
+.DS_Store
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+secrets.yaml
+*.zip
+
+# Local capture helper contains this installation's IP and remote MAC.
+research/listen.py

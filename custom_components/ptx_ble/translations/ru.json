@@ -1,0 +1,76 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Пульт PTX",
+        "data": {
+          "address": "MAC-адрес пульта",
+          "bindkey": "Ключ MiBeacon (bindkey)"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Введите MAC в формате AA:BB:CC:DD:EE:FF",
+      "invalid_key": "Нужны 32 шестнадцатеричных символа"
+    },
+    "abort": {
+      "already_configured": "Пульт уже настроен"
+    }
+  },
+  "entity": {
+    "event": {
+      "button_1": {
+        "name": "Кнопка 1",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "press": "Нажатие"
+            }
+          }
+        }
+      },
+      "button_2": {
+        "name": "Кнопка 2",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "press": "Нажатие"
+            }
+          }
+        }
+      },
+      "button_3": {
+        "name": "Кнопка 3",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "press": "Нажатие"
+            }
+          }
+        }
+      },
+      "button_4": {
+        "name": "Кнопка 4",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "press": "Нажатие"
+            }
+          }
+        }
+      },
+      "dial": {
+        "name": "Диммер",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "press": "Нажатие",
+              "rotate_left": "Влево",
+              "rotate_right": "Вправо"
+            }
+          }
+        }
+      }
+    }
+  }
+}

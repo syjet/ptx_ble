@@ -1,0 +1,76 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "PTX remote",
+        "data": {
+          "address": "Remote MAC address",
+          "bindkey": "MiBeacon bindkey"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Use AA:BB:CC:DD:EE:FF",
+      "invalid_key": "Enter 32 hexadecimal characters"
+    },
+    "abort": {
+      "already_configured": "Remote already configured"
+    }
+  },
+  "entity": {
+    "event": {
+      "button_1": {
+        "name": "Button 1",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "press": "Press"
+            }
+          }
+        }
+      },
+      "button_2": {
+        "name": "Button 2",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "press": "Press"
+            }
+          }
+        }
+      },
+      "button_3": {
+        "name": "Button 3",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "press": "Press"
+            }
+          }
+        }
+      },
+      "button_4": {
+        "name": "Button 4",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "press": "Press"
+            }
+          }
+        }
+      },
+      "dial": {
+        "name": "Dial",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "press": "Press",
+              "rotate_left": "Rotate left",
+              "rotate_right": "Rotate right"
+            }
+          }
+        }
+      }
+    }
+  }
+}
