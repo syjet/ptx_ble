@@ -2,7 +2,7 @@
 
 Источник — DEBUG RAW существующего ESPHome 2026.10.2 через Native API. Фильтр MAC задан в прошивке. В research/capture.jsonl записаны UTC и монотонное время приёма журналом на Mac, MAC из фильтра, RSSI, длина и байты adv_data_len. Время передачи в эфире, заголовок радиоканала, CRC и отдельный scan response недоступны. Подписку Bluetooth Proxy у HA не перехватывали.
 
-Во всех 136 пакетах поле Product ID равно 11273. В [каталоге MIoT](https://home.miot-spec.com/s/090615.remote.x6xnsw) этому номеру соответствует `090615.remote.x6xnsw`. Обозначение PTX-X6-QMIMB взято из описания экземпляра с тем же MAC в исходной конфигурации ESPHome.
+Во всех 136 пакетах поле Product ID равно 11273. В [каталоге MIoT](https://home.miot-spec.com/s/090615.remote.x6xnsw) этому номеру соответствует `090615.remote.x6xnsw`. Модель PTX-X6-QMIMB и SKU PTX06000830 подтверждены [этикеткой на упаковке](docs/ptx-x6-qmimb.jpg).
 
 ## Формат
 
