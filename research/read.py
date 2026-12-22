@@ -1,8 +1,9 @@
-import re,json
+import json
+from local_key import bindkey
 from pathlib import Path
 from cryptography.hazmat.primitives.ciphers.aead import AESCCM
 p=Path(__file__).parent
-cipher=AESCCM(bytes.fromhex(re.search(r'const char \*k = "([0-9a-f]{32})"',(p.parent.parent/'co2-ble-v2.yaml').read_text())[1]),tag_length=4)
+cipher=AESCCM(bytes.fromhex(bindkey()),tag_length=4)
 last=None
 for i,line in enumerate((p/'capture.jsonl').read_text().splitlines(),1):
     r=json.loads(line)
